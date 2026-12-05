@@ -1,0 +1,58 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+.output
+.vinxi
+.tanstack/**
+.nitro
+*.local
+
+# Env files (secrets) — keep .env.example tracked
+.env
+.env.*
+!.env.example
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw event footage dumps — kept locally for reference/curation only.
+# The website only ever uses the compressed derivatives already committed
+# under public/images/ and public/videos/room/ — these source folders are
+# never referenced by app code and are too large for git (692MB+, plus a
+# 285MB single file that exceeds GitHub's 100MB per-file push limit).
+/EVENT-8TH-AUG PHOTOS/
+/public/videos/room/linkndpost video.MOV
+
+# Raw source media (uncompressed originals) — the site only uses the
+# curated + compressed copies under public/. Local-only; never tracked.
+/photos/
+/logo/
+
+.vercel
+.env*
